@@ -19,9 +19,9 @@
     .cursor { animation: measure 16s infinite; }
     @keyframes measure {
       0%, 20% { transform: translateX(112px); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
-      25%, 45% { transform: translateX(380px); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
+      25%, 45% { transform: translateX(336px); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
       50%, 70% { transform: translateX(560px); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
-      75%, 95% { transform: translateX(744px); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
+      75%, 95% { transform: translateX(784px); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
       100% { transform: translateX(112px); }
     }
     .st { opacity: 0; animation: show 16s infinite both; }
@@ -49,16 +49,16 @@
   <path d="M56 390V402M64 396V402M72 396V402M80 396V402M88 396V402M96 390V402M104 396V402M112 396V402M120 396V402M128 396V402M136 390V402M144 396V402M152 396V402M160 396V402M168 396V402M176 390V402M184 396V402M192 396V402M200 396V402M208 396V402M216 390V402M224 396V402M232 396V402M240 396V402M248 396V402M256 390V402M264 396V402M272 396V402M280 396V402M288 396V402M296 390V402M304 396V402M312 396V402M320 396V402M328 396V402M336 390V402M344 396V402M352 396V402M360 396V402M368 396V402M376 390V402M384 396V402M392 396V402M400 396V402M408 396V402M416 390V402M424 396V402M432 396V402M440 396V402M448 396V402M456 390V402M464 396V402M472 396V402M480 396V402M488 396V402M496 390V402M504 396V402M512 396V402M520 396V402M528 396V402M536 390V402M544 396V402M552 396V402M560 396V402M568 396V402M576 390V402M584 396V402M592 396V402M600 396V402M608 396V402M616 390V402M624 396V402M632 396V402M640 396V402M648 396V402M656 390V402M664 396V402M672 396V402M680 396V402M688 396V402M696 390V402M704 396V402M712 396V402M720 396V402M728 396V402M736 390V402M744 396V402M752 396V402M760 396V402M768 396V402M776 390V402M784 396V402M792 396V402M800 396V402M808 396V402M816 390V402M824 396V402M832 396V402M840 396V402M848 396V402M856 390V402M864 396V402M872 396V402M880 396V402M888 396V402M896 390V402M904 396V402" stroke="#f1eff5" stroke-opacity="0.16" stroke-width="1"/>
 
   <!-- 노선 -->
-  <line x1="56" y1="414" x2="744" y2="414" stroke="#8b5cf6" stroke-width="6" stroke-linecap="round"/>
-  <line x1="744" y1="414" x2="904" y2="414" stroke="#3b3646" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <line x1="56" y1="414" x2="784" y2="414" stroke="#8b5cf6" stroke-width="6" stroke-linecap="round"/>
+  <line x1="784" y1="414" x2="904" y2="414" stroke="#3b3646" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
   <circle cx="112" cy="414" r="8" fill="#8b5cf6" stroke="#0b0a0f" stroke-width="4"/>
-  <circle cx="380" cy="414" r="8" fill="#8b5cf6" stroke="#0b0a0f" stroke-width="4"/>
+  <circle cx="336" cy="414" r="8" fill="#8b5cf6" stroke="#0b0a0f" stroke-width="4"/>
   <circle cx="560" cy="414" r="8" fill="#8b5cf6" stroke="#0b0a0f" stroke-width="4"/>
-  <circle cx="744" cy="414" r="10" fill="#f1eff5" stroke="#8b5cf6" stroke-width="4"/>
-  <text x="100" y="452" class="label">ShooT</text>
-  <text x="368" y="452" class="label">이음</text>
-  <text x="548" y="452" class="label">LOCORI</text>
-  <text x="732" y="452" class="label">PC Build Checker</text>
+  <circle cx="784" cy="414" r="10" fill="#f1eff5" stroke="#8b5cf6" stroke-width="4"/>
+  <text x="112" y="452" text-anchor="middle" class="label">ShooT</text>
+  <text x="336" y="452" text-anchor="middle" class="label">이음</text>
+  <text x="560" y="452" text-anchor="middle" class="label">LOCORI</text>
+  <text x="784" y="452" text-anchor="middle" class="label">PC Build Checker</text>
 
   <!-- 01 ShooT -->
   <g class="st s0">
@@ -67,7 +67,7 @@
     <text x="56" y="280" class="fname">ShooT</text>
     <text x="56" y="310" class="fdesc">그룹 단위로 함께 쓰는 공유 가계부</text>
     <text x="56" y="336" class="fmeta">2026.08 · 팀 프로젝트</text>
-    <text x="100" y="452" class="label on">ShooT</text>
+    <text x="112" y="452" text-anchor="middle" class="label on">ShooT</text>
   </g>
 
   <!-- 02 이음 -->
@@ -77,7 +77,7 @@
     <text x="56" y="280" class="fname">이음</text>
     <text x="56" y="310" class="fdesc">위기 청소년을 위한 연습 · 쪽지 서비스</text>
     <text x="56" y="336" class="fmeta">2026.11 · 팀 프로젝트</text>
-    <text x="368" y="452" class="label on">이음</text>
+    <text x="336" y="452" text-anchor="middle" class="label on">이음</text>
   </g>
 
   <!-- 03 LOCORI -->
@@ -87,7 +87,7 @@
     <text x="56" y="280" class="fname">LOCORI</text>
     <text x="56" y="310" class="fdesc">골목 가게들이 함께 쓰는 공동 예약 CRM</text>
     <text x="56" y="336" class="fmeta">2026.11 · 팀 프로젝트</text>
-    <text x="548" y="452" class="label on">LOCORI</text>
+    <text x="560" y="452" text-anchor="middle" class="label on">LOCORI</text>
   </g>
 
   <!-- 04 PC Build Checker: 아직 배포 전이라 화면 없음 -->
@@ -97,7 +97,7 @@
     <text x="56" y="280" class="fname">PC Build Checker</text>
     <text x="56" y="310" class="fdesc">PC 견적과 조립 간섭을 mm로 확인</text>
     <text x="56" y="336" class="fmeta">2026.12 · 팀 프로젝트</text>
-    <text x="732" y="452" class="label on">PC Build Checker</text>
+    <text x="784" y="452" text-anchor="middle" class="label on">PC Build Checker</text>
   </g>
 
   <!-- 측정 커서: 눈금자 위를 지나 역마다 멈춘다 -->
