@@ -1,52 +1,106 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="408" viewBox="0 0 960 408" role="img" aria-label="어긋난 1mm까지 찾아내고, 끝까지 맞물리게 만드는 개발자. 프로젝트 노선: ShooT, 이음, LOCORI, PC Build Checker(운행 중)">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="488" viewBox="0 0 960 488" role="img" aria-label="어긋난 1mm까지 찾아내고, 끝까지 맞물리게 만드는 개발자. 프로젝트 노선: ShooT, 이음, LOCORI, PC Build Checker(운행 중)">
   <style>
     /*FONTS*/
     text { font-family: P, 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; font-variant-numeric: tabular-nums; }
-    .lead { fill: #f1eff5; font-size: 38px; font-weight: 700; letter-spacing: -0.76px; }
+    .lead { fill: #f1eff5; font-size: 30px; font-weight: 700; letter-spacing: -0.6px; }
     .accent { fill: #8b5cf6; }
-    .sub { fill: #a7a2b2; font-size: 16px; font-weight: 400; }
-    .meta { fill: #6f6a7b; font-size: 12px; font-weight: 600; }
-    .name { fill: #f1eff5; font-size: 20px; font-weight: 600; letter-spacing: -0.2px; }
-    .desc { fill: #a7a2b2; font-size: 14px; font-weight: 400; }
+    .stack { fill: #a7a2b2; font-size: 14px; font-weight: 400; }
+    .now { fill: #8b5cf6; font-size: 13px; font-weight: 600; }
+    .fname { fill: #f1eff5; font-size: 28px; font-weight: 700; letter-spacing: -0.4px; }
+    .fdesc { fill: #a7a2b2; font-size: 16px; font-weight: 400; }
+    .fmeta { fill: #6f6a7b; font-size: 13px; font-weight: 600; }
+    .label { fill: #6f6a7b; font-size: 14px; font-weight: 600; }
+    .label.on { fill: #f1eff5; }
+    .empty { fill: #6f6a7b; font-size: 14px; font-weight: 400; }
+
+    /* 16초에 한 바퀴: 역마다 3.2초 멈추고 0.8초 동안 다음 역으로 간다 */
+    .cursor { animation: measure 16s infinite; }
+    @keyframes measure {
+      0%, 20% { transform: translateX(112px); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
+      25%, 45% { transform: translateX(380px); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
+      50%, 70% { transform: translateX(560px); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
+      75%, 95% { transform: translateX(744px); animation-timing-function: cubic-bezier(.3, 0, .2, 1); }
+      100% { transform: translateX(112px); }
+    }
+    .st { opacity: 0; animation: show 16s infinite both; }
+    .s1 { animation-delay: 4s; } .s2 { animation-delay: 8s; } .s3 { animation-delay: 12s; }
+    @keyframes show { 0% { opacity: 0; } 2.5%, 20% { opacity: 1; } 22.5%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .st { animation: none; }
+      .cursor { transform: translateX(112px); }
+      .s0 { opacity: 1; }
+    }
   </style>
-  <rect width="960" height="408" rx="16" fill="#0b0a0f"/>
+  <defs>
+    <clipPath id="frame"><rect x="480" y="56" width="424" height="265" rx="12"/></clipPath>
+  </defs>
+  <rect width="960" height="488" rx="16" fill="#0b0a0f"/>
 
-  <text x="56" y="100" class="lead">어긋난 <tspan class="accent">1mm</tspan>까지 찾아내고,</text>
-  <text x="56" y="148" class="lead">끝까지 맞물리게 만드는 개발자</text>
-  <text x="56" y="190" class="sub">Java · Spring Boot · JPA · React · TypeScript · three.js · MySQL</text>
+  <text x="56" y="92" class="lead">어긋난 <tspan class="accent">1mm</tspan>까지 찾아내고,</text>
+  <text x="56" y="132" class="lead">끝까지 맞물리게 만드는 개발자</text>
+  <text x="56" y="168" class="stack">Java · Spring Boot · JPA · React · TypeScript · three.js · MySQL</text>
 
-  <!-- 1mm 눈금자: 8px마다 짧은 눈금, 40px마다 긴 눈금 -->
+  <!-- 화면 틀: 화면이 없는 역에서는 이 바탕이 보인다 -->
+  <rect x="480" y="56" width="424" height="265" rx="12" fill="#131119"/>
+
+  <!-- 1mm 눈금자 -->
   <path id="ruler" stroke="#f1eff5" stroke-opacity="0.16" stroke-width="1"/>
 
   <!-- 노선 -->
-  <line x1="56" y1="262" x2="744" y2="262" stroke="#8b5cf6" stroke-width="6" stroke-linecap="round"/>
-  <line x1="744" y1="262" x2="904" y2="262" stroke="#3b3646" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <line x1="56" y1="414" x2="744" y2="414" stroke="#8b5cf6" stroke-width="6" stroke-linecap="round"/>
+  <line x1="744" y1="414" x2="904" y2="414" stroke="#3b3646" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+  <circle cx="112" cy="414" r="8" fill="#8b5cf6" stroke="#0b0a0f" stroke-width="4"/>
+  <circle cx="380" cy="414" r="8" fill="#8b5cf6" stroke="#0b0a0f" stroke-width="4"/>
+  <circle cx="560" cy="414" r="8" fill="#8b5cf6" stroke="#0b0a0f" stroke-width="4"/>
+  <circle cx="744" cy="414" r="10" fill="#f1eff5" stroke="#8b5cf6" stroke-width="4"/>
+  <text x="100" y="452" class="label">ShooT</text>
+  <text x="368" y="452" class="label">이음</text>
+  <text x="548" y="452" class="label">LOCORI</text>
+  <text x="732" y="452" class="label">PC Build Checker</text>
 
   <!-- 01 ShooT -->
-  <circle cx="112" cy="262" r="8" fill="#8b5cf6" stroke="#0b0a0f" stroke-width="4"/>
-  <text x="100" y="302" class="meta">01</text>
-  <text x="100" y="330" class="name">ShooT</text>
-  <text x="100" y="356" class="desc">함께 쓰는 공유 가계부</text>
-  <text x="100" y="376" class="desc">영수증 OCR · 저금통 펫</text>
+  <g class="st s0">
+    <image href="shot:shoot" x="480" y="56" width="424" height="265" preserveAspectRatio="xMidYMid slice" clip-path="url(#frame)"/>
+    <text x="56" y="244" class="now">01 · 이번 역</text>
+    <text x="56" y="280" class="fname">ShooT</text>
+    <text x="56" y="310" class="fdesc">그룹 단위로 함께 쓰는 공유 가계부</text>
+    <text x="56" y="336" class="fmeta">2026.08 · 팀 프로젝트</text>
+    <text x="100" y="452" class="label on">ShooT</text>
+  </g>
 
   <!-- 02 이음 -->
-  <circle cx="380" cy="262" r="8" fill="#8b5cf6" stroke="#0b0a0f" stroke-width="4"/>
-  <text x="368" y="302" class="meta">02</text>
-  <text x="368" y="330" class="name">이음</text>
-  <text x="368" y="356" class="desc">위기 청소년을 위한</text>
-  <text x="368" y="376" class="desc">연습 · 쪽지 서비스</text>
+  <g class="st s1">
+    <image href="shot:ieum" x="480" y="56" width="424" height="265" preserveAspectRatio="xMidYMid slice" clip-path="url(#frame)"/>
+    <text x="56" y="244" class="now">02 · 이번 역</text>
+    <text x="56" y="280" class="fname">이음</text>
+    <text x="56" y="310" class="fdesc">위기 청소년을 위한 연습 · 쪽지 서비스</text>
+    <text x="56" y="336" class="fmeta">2026.11 · 팀 프로젝트</text>
+    <text x="368" y="452" class="label on">이음</text>
+  </g>
 
   <!-- 03 LOCORI -->
-  <circle cx="560" cy="262" r="8" fill="#8b5cf6" stroke="#0b0a0f" stroke-width="4"/>
-  <text x="548" y="302" class="meta">03</text>
-  <text x="548" y="330" class="name">LOCORI</text>
-  <text x="548" y="356" class="desc">골목 가게들이 함께 쓰는</text>
-  <text x="548" y="376" class="desc">공동 예약 CRM</text>
+  <g class="st s2">
+    <image href="shot:locori" x="480" y="56" width="424" height="265" preserveAspectRatio="xMidYMid slice" clip-path="url(#frame)"/>
+    <text x="56" y="244" class="now">03 · 이번 역</text>
+    <text x="56" y="280" class="fname">LOCORI</text>
+    <text x="56" y="310" class="fdesc">골목 가게들이 함께 쓰는 공동 예약 CRM</text>
+    <text x="56" y="336" class="fmeta">2026.11 · 팀 프로젝트</text>
+    <text x="548" y="452" class="label on">LOCORI</text>
+  </g>
 
-  <!-- 04 PC Build Checker (운행 중) -->
-  <circle cx="744" cy="262" r="10" fill="#f1eff5" stroke="#8b5cf6" stroke-width="4"/>
-  <text x="732" y="302" class="meta">04 · <tspan class="accent">운행 중</tspan></text>
-  <text x="732" y="330" class="name">PC Build Checker</text>
-  <text x="732" y="356" class="desc">PC 견적 · 조립 간섭 확인</text>
-  <text x="732" y="376" class="desc">3D 조립 재생 · QA</text>
+  <!-- 04 PC Build Checker: 아직 배포 전이라 화면 없음 -->
+  <g class="st s3">
+    <text x="692" y="193" class="empty" text-anchor="middle">아직 배포 전이에요</text>
+    <text x="56" y="244" class="now">04 · 운행 중</text>
+    <text x="56" y="280" class="fname">PC Build Checker</text>
+    <text x="56" y="310" class="fdesc">PC 견적과 조립 간섭을 mm로 확인</text>
+    <text x="56" y="336" class="fmeta">2026.12 · 팀 프로젝트</text>
+    <text x="732" y="452" class="label on">PC Build Checker</text>
+  </g>
+
+  <!-- 측정 커서: 눈금자 위를 지나 역마다 멈춘다 -->
+  <g class="cursor" transform="translate(112 0)">
+    <path d="M-6 376H6L0 384Z" fill="#f1eff5"/>
+    <line x1="0" y1="384" x2="0" y2="426" stroke="#f1eff5" stroke-width="2"/>
+  </g>
 </svg>

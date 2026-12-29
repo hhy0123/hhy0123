@@ -18,8 +18,12 @@ let svg = readFileSync(new URL('profile.src.svg', here), 'utf8');
 
 // 눈금자: 노선 길이만큼 8px마다 눈금, 40px마다 긴 눈금
 let d = '';
-for (let x = 56; x <= 904; x += 8) d += `M${x} ${(x - 56) % 40 === 0 ? 240 : 246}V250`;
+for (let x = 56; x <= 904; x += 8) d += `M${x} ${(x - 56) % 40 === 0 ? 390 : 396}V402`;
 svg = svg.replace('<path id="ruler"', `<path d="${d}"`);
+
+// 서비스 화면: build/shots/<이름>.jpg (배포 사이트를 1280x800으로 찍어 848x530으로 줄인 것)
+svg = svg.replace(/href="shot:(\w+)"/g, (_, name) =>
+  `href="data:image/jpeg;base64,${readFileSync(new URL(`shots/${name}.jpg`, here)).toString('base64')}"`);
 
 const text = [...svg.matchAll(/<text[^>]*>(.*?)<\/text>/g)].map((m) => m[1].replace(/<[^>]+>/g, '')).join('');
 const chars = [...new Set(text)].join('');
