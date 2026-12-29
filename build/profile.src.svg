@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="408" viewBox="0 0 960 408" role="img" aria-label="어긋난 1mm까지 찾아내고, 끝까지 맞물리게 만드는 개발자. 프로젝트 노선: ShooT, 이음, LOCORI, PC Build Checker(운행 중)">
+  <style>
+    /*FONTS*/
+    text { font-family: P, 'Pretendard', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; font-variant-numeric: tabular-nums; }
+    .lead { fill: #f1eff5; font-size: 38px; font-weight: 700; letter-spacing: -0.76px; }
+    .accent { fill: #8b5cf6; }
+    .sub { fill: #a7a2b2; font-size: 16px; font-weight: 400; }
+    .meta { fill: #6f6a7b; font-size: 12px; font-weight: 600; }
+    .name { fill: #f1eff5; font-size: 20px; font-weight: 600; letter-spacing: -0.2px; }
+    .desc { fill: #a7a2b2; font-size: 14px; font-weight: 400; }
+  </style>
+  <rect width="960" height="408" rx="16" fill="#0b0a0f"/>
+
+  <text x="56" y="100" class="lead">어긋난 <tspan class="accent">1mm</tspan>까지 찾아내고,</text>
+  <text x="56" y="148" class="lead">끝까지 맞물리게 만드는 개발자</text>
+  <text x="56" y="190" class="sub">Java · Spring Boot · JPA · React · TypeScript · three.js · MySQL</text>
+
+  <!-- 1mm 눈금자: 8px마다 짧은 눈금, 40px마다 긴 눈금 -->
+  <path id="ruler" stroke="#f1eff5" stroke-opacity="0.16" stroke-width="1"/>
+
+  <!-- 노선 -->
+  <line x1="56" y1="262" x2="744" y2="262" stroke="#8b5cf6" stroke-width="6" stroke-linecap="round"/>
+  <line x1="744" y1="262" x2="904" y2="262" stroke="#3b3646" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"/>
+
+  <!-- 01 ShooT -->
+  <circle cx="112" cy="262" r="8" fill="#8b5cf6" stroke="#0b0a0f" stroke-width="4"/>
+  <text x="100" y="302" class="meta">01</text>
+  <text x="100" y="330" class="name">ShooT</text>
+  <text x="100" y="356" class="desc">함께 쓰는 공유 가계부</text>
+  <text x="100" y="376" class="desc">영수증 OCR · 저금통 펫</text>
+
+  <!-- 02 이음 -->
+  <circle cx="380" cy="262" r="8" fill="#8b5cf6" stroke="#0b0a0f" stroke-width="4"/>
+  <text x="368" y="302" class="meta">02</text>
+  <text x="368" y="330" class="name">이음</text>
+  <text x="368" y="356" class="desc">위기 청소년을 위한</text>
+  <text x="368" y="376" class="desc">연습 · 쪽지 서비스</text>
+
+  <!-- 03 LOCORI -->
+  <circle cx="560" cy="262" r="8" fill="#8b5cf6" stroke="#0b0a0f" stroke-width="4"/>
+  <text x="548" y="302" class="meta">03</text>
+  <text x="548" y="330" class="name">LOCORI</text>
+  <text x="548" y="356" class="desc">골목 가게들이 함께 쓰는</text>
+  <text x="548" y="376" class="desc">공동 예약 CRM</text>
+
+  <!-- 04 PC Build Checker (운행 중) -->
+  <circle cx="744" cy="262" r="10" fill="#f1eff5" stroke="#8b5cf6" stroke-width="4"/>
+  <text x="732" y="302" class="meta">04 · <tspan class="accent">운행 중</tspan></text>
+  <text x="732" y="330" class="name">PC Build Checker</text>
+  <text x="732" y="356" class="desc">PC 견적 · 조립 간섭 확인</text>
+  <text x="732" y="376" class="desc">3D 조립 재생 · QA</text>
+</svg>
